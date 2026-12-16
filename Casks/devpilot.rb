@@ -1,6 +1,6 @@
 cask "devpilot" do
-  version "0.2.2"
-  sha256 "b574a0ac11ce1a2f17e1dbd85d666605aa1c30b7f846fdf6aafbbc7ba324391a"
+  version "0.2.3"
+  sha256 "e2546fcae857396e30b54ae38a6036e36a1663887cc2e886bc3ca6b08673f91a"
 
   url "https://github.com/pkc918/DevPilot/releases/download/v#{version}/DevPilot-v#{version}.dmg"
   name "DevPilot"
